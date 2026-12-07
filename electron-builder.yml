@@ -1,0 +1,11 @@
+appId: org.netizensoftware.netizenterminal
+productName: Netizen-Terminal
+directories:
+  output: build
+files:
+  - out/**
+linux:
+  target:
+    - AppImage
+  category: Utility
+  artifactName: ${productName}-${version}.${ext}
