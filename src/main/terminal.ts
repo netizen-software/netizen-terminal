@@ -34,6 +34,7 @@ export const registerTerminalIpc = (): void => {
         terminal.onExit(({ exitCode }) => {
           terminal = undefined;
           event.sender.send(IPC_CHANNELS.terminalExit, exitCode);
+          app.quit();
         });
 
         return true;
