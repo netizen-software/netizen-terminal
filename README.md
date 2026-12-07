@@ -3,6 +3,9 @@
 Netizen Terminal is a minimal terminal emulator for Linux built with TypeScript,
 Electron, xterm.js, and a native pseudo-terminal.
 
+<img width="502" alt="Screenshot From 2026-12-07 12-53-28" src="https://github.com/user-attachments/assets/dedee142-592f-4133-bafe-827e9ec8eabe" />
+
+
 ## Features
 
 - Open a single shell session in a focused terminal window.
